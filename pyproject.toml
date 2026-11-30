@@ -1,0 +1,16 @@
+[project]
+name = "custom-mcp-app"
+version = "0.1.0"
+description = "A simple custom MCP math server consumed by a LangChain agent with Google Gemini."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.5.3",
+    "langchain-mcp-adapters>=0.3.2",
+    "mcp>=1.30.0,<2",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = ["isort>=9.0.2"]
